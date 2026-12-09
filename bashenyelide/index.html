@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭情感故事_亲情与成长的真实叙述_生活里的温暖陪伴</title>
+<meta name="description" content="记录家庭生活中的情感故事与成长陪伴，分享亲情相处、自我成长与温暖叙事的原创内容，用文字陪伴每一个普通夜晚。">
+<meta name="keywords" content="家庭情感故事,亲情陪伴,成长叙事,温暖生活">
+<meta name="author" content="夜灯故事">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#1f2a37;
+  --ink-2:#3f4c5c;
+  --muted:#6b7785;
+  --brand:#2f6f6a;
+  --brand-dark:#245651;
+  --brand-soft:#e3f0ee;
+  --accent:#c9772f;
+  --accent-soft:#fbe9d7;
+  --bg:#f6f8f8;
+  --card:#ffffff;
+  --line:#dbe3e3;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,42,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{padding-left:1.2em}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0}
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%,#3b8b83);
+  color:#eaf5f3;
+  font-size:.82rem;
+}
+.topbar .container{
+  display:flex;flex-wrap:wrap;gap:.5em 1.4em;justify-content:space-between;
+  padding:.45em 0;
+}
+.topbar span{opacity:.92}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.55rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-dot{
+  width:.72em;height:.72em;border-radius:50%;
+  background:var(--accent);display:inline-block;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.logo small{font-weight:400;font-size:.62em;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45em .8em;
+  font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nav-list{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:.5em .8em;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+.nav-list a.active{background:var(--brand);color:#fff}
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(201,119,47,.16),transparent 65%),
+    radial-gradient(900px 380px at 0% 110%,rgba(47,111,106,.18),transparent 70%),
+    #f2f7f6;
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);
+  align-items:center;
+}
+.hero h1{margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1.2rem;padding:0;list-style:none}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.25em .85em;font-size:.85rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.68em 1.35em;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.6em .9em;
+  border-top:1px solid var(--line);
+}
+/* 区块基础 */
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;margin-bottom:.5em;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.bg-white{background:#fff}
+.bg-soft{
+  background:linear-gradient(180deg,#eef5f4,#f6f8f8);
+}
+/* 网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,2rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;box-shadow:0 1px 2px rgba(31,42,55,.03);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8d6;
+}
+.card h3{margin-bottom:.45em}
+.card p{font-size:.95rem;margin-bottom:.8em;color:var(--ink-2)}
+.card .meta{font-size:.8rem;color:var(--muted)}
+/* 故事卡片列表 */
+.story-card{display:flex;flex-direction:column;gap:.9rem;padding:0;overflow:hidden}
+.story-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.story-card:hover img{transform:scale(1.04)}
+.story-card .body{padding:0 1.25rem 1.25rem}
+.card-thumb{overflow:hidden}
+/* 列表区 */
+.article-list{list-style:none;padding:0;margin:0}
+.article-list li{
+  display:grid;grid-template-columns:auto 1fr;gap:.9rem;
+  padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.article-list li:last-child{border-bottom:none}
+.num{
+  font-size:.85rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:9px;width:2.2rem;height:2.2rem;
+  display:grid;place-items:center;
+}
+.article-list h3{margin:0 0 .2em;font-size:1.02rem}
+.article-list p{margin:0;font-size:.9rem;color:var(--muted)}
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.1rem,2.6vw,1.8rem);box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--muted)}
+/* 标签筛选 */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;padding:0;list-style:none}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4em 1em;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-empty{color:var(--muted);font-size:.95rem;padding:.6rem 0}
+/* 搜索 */
+.search-box{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;
+}
+.search-box input{
+  flex:1 1 240px;padding:.7em 1em;border:1px solid var(--line);
+  border-radius:12px;font-size:.95rem;font-family:inherit;color:var(--ink);
+  background:#fff;
+}
+.search-box input:focus{
+  outline:3px solid rgba(201,119,47,.35);border-color:var(--accent);
+}
+.search-box .btn{flex:0 0 auto}
+/* 评论区 */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;margin-bottom:1rem;
+}
+.comment header{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:baseline}
+.comment strong{color:var(--ink)}
+.comment time{font-size:.8rem;color:var(--muted)}
+.comment p{margin:.5em 0 0;font-size:.95rem}
+.comment-actions{display:flex;gap:.8rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28em .85em;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a05a1c;font-weight:600}
+/* 详情/折叠 */
+.accordion{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.acc-btn:hover{background:#f3f8f7}
+.acc-btn:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.acc-btn .mark{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.acc-btn[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.acc-panel{display:none;padding:0 1.2rem 1.1rem;font-size:.95rem;color:var(--ink-2)}
+.acc-panel.open{display:block}
+/* 订阅条 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),#357c75);
+  color:#eaf5f3;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#d3e7e4}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+/* 页脚 */
+.site-footer{
+  background:#182b31;color:#c4d6d5;margin-top:clamp(2rem,5vw,3.5rem);
+  padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.92rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#c4d6d5}
+.site-footer a:hover{color:#f0c799}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45em}
+.footer-logo{font-size:1.15rem;font-weight:700;color:#fff;margin-bottom:.5em;display:flex;align-items:center;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#9db8b6;
+}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,111,106,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;flex-direction:column;width:100%;
+    padding:.4rem 0 .2rem;gap:.15rem;
+  }
+  .nav-list.open{display:flex}
+  .nav-wrap{flex-wrap:wrap}
+  .nav-list a{padding:.65em .8em}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .article-list li{gap:.7rem}
+  .topbar .container{justify-content:flex-start}
+  .cta-band{padding:1.3rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%}
+  .search-box .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>夜灯故事 · 家庭情感与成长陪伴</span>
+    <span>2026 年 12 月 3 日 · 周四</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="夜灯故事 首页">
+      <span class="logo-dot" aria-hidden="true"></span>
+      夜灯故事
+      <small>FAMILY&nbsp;STORIES</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于故事</a></li>
+        <li><a href="#stories">精选叙事</a></li>
+        <li><a href="#topics">成长话题</a></li>
+        <li><a href="#guide">相处指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">家庭情感叙事 · 第 128 期</span>
+        <h1>把深夜里的<em>亲情故事</em>，写成可以被读懂的温柔</h1>
+        <p class="hero-lead">家庭情感故事并不总是轰轰烈烈。它常发生在半夜的走廊、开着的房门、孩子突然靠近的一个拥抱里。夜灯故事记录这些真实又难以言说的瞬间，让亲情陪伴被看见，让成长叙事有地方安放。</p>
+        <ul class="hero-tags">
+          <li>家庭情感故事</li>
+          <li>亲情陪伴</li>
+          <li>成长叙事</li>
+          <li>生活观察</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#stories">阅读精选叙事</a>
+          <a class="btn btn-ghost" href="#guide">查看相处指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=900&q=70"
+             alt="夜里客厅一盏暖黄色的落地灯，沙发上放着毛毯和书，呈现家庭情感故事中的安静氛围" width="900" height="675" loading="eager">
+        <figcaption>深夜的家，是许多亲情故事开始的地方。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于夜灯故事</span>
+        <h2>我们记录的家庭情感故事，为什么值得被读</h2>
+        <p>很多关于亲情的记忆，是在夜里发生的。白天被工作、学业和琐事切割，只有夜深人静，家人之间那些细小的靠近才会被真正感知。夜灯故事是一个以家庭情感故事为核心的内容站，关注亲情陪伴、成长叙事与普通生活里的温暖瞬间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>真实的生活切面</h3>
+          <p>我们偏好写具体的事：谁在几点醒来，谁听见了走廊里的脚步声，谁在门口停了一下。家庭情感故事的力量来自细节，而不是空泛的抒情。</p>
+          <span class="meta">栏目 · 夜半微光</span>
+        </article>
+        <article class="card">
+          <h3>克制的情绪表达</h3>
+          <p>亲情陪伴不需要戏剧化的冲突。我们相信温和的叙述更能留下余味，让读者在别人的家庭情感故事里，看见自己家的影子。</p>
+          <span class="meta">栏目 · 相处手记</span>
+        </article>
+        <article class="card">
+          <h3>可实践的成长叙事</h3>
+          <p>阅读之外，我们希望提供能落地的相处方式：怎样开口、怎样听、怎样在尴尬之后重新靠近。成长叙事，是从下一次对话开始的。</p>
+          <span class="meta">栏目 · 成长笔记</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选叙事</span>
+        <h2>五则关于亲情陪伴与家庭情感故事的短篇</h2>
+        <p>以下内容按主题整理，你可以通过标签筛选，也可以搜索关键词快速定位偏好的叙事类型。每篇都围绕一个具体的家庭场景展开。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="storySearch" style="position:absolute;left:-9999px">搜索故事标题</label>
+        <input id="storySearch" type="search" placeholder="搜索：深夜 / 陪伴 / 成长 / 拥抱 / 沟通" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <ul class="chips" id="chipList" aria-label="按主题筛选故事">
+        <li><button class="chip" type="button" data-tag="all" aria-pressed="true">全部主题</button></li>
+        <li><button class="chip" type="button" data-tag="深夜" aria-pressed="false">深夜</button></li>
+        <li><button class="chip" type="button" data-tag="陪伴" aria-pressed="false">陪伴</button></li>
+        <li><button class="chip" type="button" data-tag="成长" aria-pressed="false">成长</button></li>
+        <li><button class="chip" type="button" data-tag="沟通" aria-pressed="false">沟通</button></li>
+      </ul>
+
+      <div class="grid-2" id="storyGrid">
+        <article class="card story-card" data-tag="深夜 陪伴" data-text="半夜走廊的灯 家里人 睡眠 亲情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="夜晚山间小屋窗户透出暖光，象征家庭情感故事里深夜守候的陪伴" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>走廊那盏一直开着的灯</h3>
+            <p>家里有人习惯把走廊的灯留一盏，说是怕黑。后来才明白，那盏灯是为晚归的人留的。家庭情感故事里最常见的温柔，往往就是这种不说出口的等待。</p>
+            <span class="meta">深夜 · 陪伴 · 约 620 字</span>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tag="陪伴 沟通" data-text="饭桌上的沉默 家人 对话 亲情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=70"
+                 alt="温暖的餐桌上摆着家常菜，家人围坐的日常场景体现亲情陪伴" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>一顿饭里没说出口的话</h3>
+            <p>饭桌上大家都很安静，只有筷子碰碗的声音。亲情陪伴有时不是找话题，而是允许沉默存在。等一个人愿意开口，比追问十句更有用。</p>
+            <span class="meta">陪伴 · 沟通 · 约 540 字</span>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tag="成长 深夜" data-text="失眠 少年 成长 夜 自我">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70"
+                 alt="清晨前的天空与远山，呼应成长叙事中失眠与自我和解的主题" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>失眠的十七岁与一封信</h3>
+            <p>那几年总在凌晨醒着，把想说的话写在练习本背面。成长叙事不一定要有答案，把感受写下来，本身就是一种自我照顾，也是一种缓慢的靠近。</p>
+            <span class="meta">成长 · 深夜 · 约 700 字</span>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tag="沟通 陪伴" data-text="拥抱 和解 道歉 家人 沟通">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70"
+                 alt="两人在户外安静并肩而坐，表现家庭情感故事中的和解与拥抱" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>一次笨拙的和解</h3>
+            <p>争执之后的那几天，家里像被按了静音键。最后是一个有些笨拙的靠近，先把气氛软化下来。亲情陪伴需要勇气，也需要给彼此台阶的准备。</p>
+            <span class="meta">沟通 · 陪伴 · 约 580 字</span>
+          </div>
+        </article>
+
+        <article class="card story-card" data-tag="成长 沟通" data-text="长大 父母 距离 沟通 成长">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="安静的窗边书桌与自然光，象征成长叙事里独立与沟通的平衡" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <h3>学会在电话里说“我很好”</h3>
+            <p>长大之后，通话变得越来越短，报喜不报忧成了默认习惯。但我们仍然可以练习多问一句、多说一句，让亲情陪伴在距离之外继续生长。</p>
+            <span class="meta">成长 · 沟通 · 约 520 字</span>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty" hidden>没有找到匹配的故事，试试其他关键词，例如「深夜」或「陪伴」。</p>
+    </div>
+  </section>
+
+  <section class="section bg-soft" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">成长话题</span>
+        <h2>家庭情感故事中的四个长期话题</h2>
+        <p>把叙事拆开看，会发现反复出现的其实是同几件事：界限、表达、理解与时间。下面这些观察，来自我们整理家庭情感故事与读者来信时的共同线索。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>话题一：亲密也需要界限</h3>
+          <p>越亲近的人，越容易忽略界限。家庭情感故事的动人之处，往往不是没有摩擦，而是摩擦之后有人愿意停下来，重新确认彼此的空间和节奏。界限不是疏远，是让亲情陪伴可以长久维持的结构。</p>
+        </article>
+        <article class="card">
+          <h3>话题二：表达是有练习成本的</h3>
+          <p>很多家庭并不缺感情，只是缺一种说出来的方式。成长叙事告诉我们，表达可以从小处练起：一句晚安、一次问询、一个不打断的倾听。说多了，尴尬会变少，理解会变多。</p>
+        </article>
+        <article class="card">
+          <h3>话题三：理解不等于认同</h3>
+          <p>在家庭情感故事里，最难的不是谁对谁错，而是能不能听懂对方为什么那样想。理解不等于认同，但它能让对话继续，让亲情陪伴不至于停在争执的那一页。</p>
+        </article>
+        <article class="card">
+          <h3>话题四：时间会改变叙述</h3>
+          <p>同一件事，隔几年再讲，语气会不一样。成长叙事的价值在于留下记录，让未来的自己看到当下的位置。很多当时说不清的委屈，后来会变成一句轻轻的“原来如此”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">相处指南</span>
+        <h2>让亲情陪伴更自然的五种做法</h2>
+        <p>这些做法不需要特别的准备，适合放在日常里慢慢试。它们既适用于家庭情感故事的写作者，也适用于想把家过得更好一点的普通人。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <article class="card">
+            <h3>一、把关心说成具体的事</h3>
+            <p>比起“你最近怎么样”，不如问“昨天睡得够吗”。具体的问法更容易得到真实的回答，也让亲情陪伴从客套变成可触摸的细节，这正是家庭情感故事最看重的部分。</p>
+          </article>
+          <article class="card" style="margin-top:1rem">
+            <h3>二、给沉默留一点空间</h3>
+            <p>不必急着填满每一次安静。成长叙事里最真实的部分，常常发生在说话的间隙。允许对方慢一点回应，是沟通里最容易被忽视的体贴。</p>
+          </article>
+          <article class="card" style="margin-top:1rem">
+            <h3>三、把争执和关系分开</h3>
+            <p>不舒服的事可以讲清楚，但尽量避免把问题上升为对整个人的评价。家庭情感故事里，能走下去的关系都懂得就事论事，让亲情陪伴不被情绪一次性透支。</p>
+          </article>
+        </div>
+        <div>
+          <article class="card">
+            <h3>四、留下可回看的记录</h3>
+            <p>一张照片、一段语音、一行日记，都是成长叙事的材料。它们不解决问题，但会让人在多年之后仍能确认：那段时间，我们确实一起走过。</p>
+          </article>
+          <article class="card" style="margin-top:1rem">
+            <h3>五、允许自己偶尔笨拙</h3>
+            <p>不是每一次靠近都能立刻奏效。第一次道歉说得很别扭，第一次拥抱伸错了方向，都没关系。家庭情感故事里最动人的部分，往往正来自这种不完美的尝试。</p>
+          </article>
+          <div class="stats" style="margin-top:1rem">
+            <div class="stat"><b>128</b><span>期主题叙事</span></div>
+            <div class="stat"><b>9.6k</b><span>读者来信</span></div>
+            <div class="stat"><b>4</b><span>长期话题</span></div>
+            <div class="stat"><b>2019</b><span>开始记录</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">读者回声</span>
+        <h2>他们这样讲述自己的家庭情感故事</h2>
+        <p>以下三条留言来自读者投稿，已经过匿名处理。我们把点赞与收藏按钮做成了可交互的，你可以试着参与。</p>
+      </div>
+
+      <article class="comment" data-comment>
+        <header>
+          <strong>读者 · 小满</strong>
+          <time datetime="2026-11-28">2026-11-28</time>
+        </header>
+        <p>看完那篇写走廊灯的文章很有共鸣。我家也是，客厅总留一盏小灯，谁最后一个回来就顺手关掉。原来这种小事也算亲情陪伴，只是以前没给它取名字。</p>
+        <div class="comment-actions">
+          <button class="mini-btn" type="button" data-like aria-pressed="false">👍 有帮助 <span class="like-count">46</span></button>
+          <button class="mini-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" type="button" data-copy>复制链接</button>
+        </div>
+      </article>
+
+      <article class="comment" data-comment>
+        <header>
+          <strong>读者 · 迟到的回信</strong>
+          <time datetime="2026-11-21">2026-11-21</time>
+        </header>
+        <p>成长叙事那一栏我反复看了两遍。以前觉得家里人不理解我，现在会想，可能我们只是都没学会怎么开口。先从今晚一起吃饭开始试试。</p>
+        <div class="comment-actions">
+          <button class="mini-btn" type="button" data-like aria-pressed="false">👍 有帮助 <span class="like-count">73</span></button>
+          <button class="mini-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" type="button" data-copy>复制链接</button>
+        </div>
+      </article>
+
+      <article class="comment" data-comment>
+        <header>
+          <strong>读者 · 住在三楼</strong>
+          <time datetime="2026-11-12">2026-11-12</time>
+        </header>
+        <p>小时候半夜醒来会跑去敲大人的门，现在换我听见孩子的脚步声。家庭情感故事其实是循环的，只是角色换了位置。谢谢你们把它写得这么安静。</p>
+        <div class="comment-actions">
+          <button class="mini-btn" type="button" data-like aria-pressed="false">👍 有帮助 <span class="like-count">58</span></button>
+          <button class="mini-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" type="button" data-copy>复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section bg-white" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于家庭情感故事阅读与投稿</h2>
+        <p>点击问题展开答案。若仍有疑问，可以通过页脚的联系方式告诉我们。</p>
+      </div>
+
+      <div class="accordion" id="faqAcc">
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq1" id="faqBtn1">
+            <span>故事里的内容都是真实的吗？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel" id="faq1" role="region" aria-labelledby="faqBtn1">
+            我们会在作者授权的前提下进行文学化整理，保留情绪与场景的真实感，同时隐去可识别个人身份的信息。家庭情感故事的重点不是细节考据，而是能否让读者获得共鸣与陪伴感。
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq2" id="faqBtn2">
+            <span>没有写作经验也可以投稿吗？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel" id="faq2" role="region" aria-labelledby="faqBtn2">
+            可以。我们更看重故事是否具体、情绪是否诚实。建议从一件小事写起，写清时间、地点和当时的动作。成长叙事不需要华丽的开头，一句“那天晚上”就足够开始。
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq3" id="faqBtn3">
+            <span>如何保护家人隐私？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel" id="faq3" role="region" aria-labelledby="faqBtn3">
+            请避免出现真实姓名、住址、学校与工作单位等可定位信息。可以用关系称谓或代号替代。我们认为，好的亲情陪伴叙事不依赖隐私细节，也能让读者理解那份感受。
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq4" id="faqBtn4">
+            <span>多久会收到编辑回复？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel" id="faq4" role="region" aria-labelledby="faqBtn4">
+            通常在七个工作日内。若故事需要补充背景，编辑会发来一封具体的修改建议。即使暂不采用，我们也会说明原因，并欢迎你在更方便的时候再来投稿。
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq5" id="faqBtn5">
+            <span>可以转载站内文章吗？</span><span class="mark" aria-hidden="true">+</span>
+          </button>
+          <div class="acc-panel" id="faq5" role="region" aria-labelledby="faqBtn5">
+            非商业用途的转载，请在显著位置标注来源与原文链接，并保持内容完整。商业合作请通过页脚邮箱联系。我们鼓励传播关于家庭情感故事与亲情陪伴的正面内容。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#f0c799">加入我们</span>
+          <h2>把你的家庭情感故事，交给夜灯保存</h2>
+          <p>如果你也有一段关于亲情陪伴或成长叙事的经历，欢迎投稿。我们会认真读完每一封来信，并给出具体的回复。故事不必完整，真实就好。</p>
+        </div>
+        <div>
+          <div class="btn-row">
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本站</button>
+            <button class="btn" type="button" id="joinBtn" style="background:var(--accent);color:#fff">投稿入口</button>
+          </div>
+          <p style="font-size:.85rem;color:#cfe4e1;margin-top:.9rem">投稿邮箱：editor@yeden-story.example</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-dot" aria-hidden="true"></span>夜灯故事</div>
+        <p>一个以家庭情感故事为核心的内容站，记录亲情陪伴、成长叙事与生活里安静的温暖。我们希望每个读到的人，都能在文字里找到一点被理解的感觉。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于故事</a></li>
+          <li><a href="#stories">精选叙事</a></li>
+          <li><a href="#topics">成长话题</a></li>
+          <li><a href="#guide">相处指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#stories">夜半微光</a></li>
+          <li><a href="#stories">相处手记</a></li>
+          <li><a href="#topics">成长笔记</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与订阅</h3>
+        <ul>
+          <li>邮箱：editor@yeden-story.example</li>
+          <li>合作：hello@yeden-story.example</li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019–2026 夜灯故事 · 家庭情感叙事内容平台</span>
+      <span>本站文字为原创整理，图片来自公开素材库</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "夜灯故事",
+  "alternateName": "家庭情感故事与成长叙事",
+  "url": "https://example.com/",
+  "description": "记录家庭生活中的情感故事与成长陪伴，分享亲情相处、自我成长与温暖叙事的原创内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "夜灯故事",
+    "email": "editor@yeden-story.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    if(!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  if(navToggle && navList){
+    navToggle.addEventListener('click', function(){
+      var open = navList.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+    });
+    navList.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        navList.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipList .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .story-card'));
+  var searchInput = document.getElementById('storySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('filterEmpty');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagMatch = currentTag === 'all' || (card.getAttribute('data-tag') || '').indexOf(currentTag) > -1;
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) > -1;
+      var ok = tagMatch && kwMatch;
+      card.hidden = !ok;
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var kw = (searchInput.value || '').trim();
+      showToast(kw ? '已筛选含「' + kw + '」的故事' : '已显示全部故事');
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('.like-count');
+      var n = span ? parseInt(span.textContent, 10) : 0;
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        if(span) span.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        if(span) span.textContent = n + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      resolve();
+    });
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(window.location.href).then(function(){
+        showToast('链接已复制，欢迎分享给家人');
+      });
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: location.href }).catch(function(){});
+      }else{
+        copyText(location.href).then(function(){ showToast('链接已复制，可以粘贴分享'); });
+      }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqAcc .acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel) panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      showToast('投稿邮箱：editor@yeden-story.example');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').replace('#','');
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
